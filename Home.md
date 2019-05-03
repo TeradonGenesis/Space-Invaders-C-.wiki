@@ -1,12 +1,12 @@
 Welcome to the Space-Invaders-C- wiki!
 
-**Overview of gameplay**
+## **Overview of gameplay**
 
 **Brief introduction on Space Invaders**
 
 Space invaders is a classic arcade game. Within the shooter genre, Space Invaders was the first fixed shooter and set the template for the shoot 'em up genre. The goal is to defeat wave after wave of descending aliens with a horizontally moving laser to earn as many points as possible.
 
-**List of asset needed**
+## **List of asset needed**
 
 1)Sounds effects for the game
 
@@ -16,14 +16,14 @@ Space invaders is a classic arcade game. Within the shooter genre, Space Invader
 
 4)Sound for winning the game.
 
-## How to play
+## **How to play**
 
 1. Press S to start.
 2. Move left or right with the arrow keys.
 3. Fire at the invaders to score using the space bar.
 4. Destroy all invaders to clear a round 
 
-## Extensions
+## **Extensions**
 **Game Logic**
 1. Provide power ups
 2. Create an easy mode

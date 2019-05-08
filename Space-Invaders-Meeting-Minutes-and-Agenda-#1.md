@@ -78,11 +78,18 @@ End Time: [3:30 p.m.]
 
 ## Actions
 
-* 8-5-19 LL should create several power ups for the player ship
-* 8-5-19 AC will implement new menu background image to improve on the aesthetic of the menu
+* 8-5-19 LL should create several power ups for the player ship such as  bombs, different shot mode and etc.
 
-* 8-5-19 LL will add an instruction page to help the user understand how to play the game
+* 8-5-19 LL should create an easy mode to set several difficulty for the game
 
-* 8-5-19 LL will change the ship images to a more realistic one to help improve the look of the ship
+* 8-5-19 LL should create a high score page to display a leader board for the game
 
-* 8-5-19 MC will improve on the high score UI to include options to cycle from easy, medium, and hard mode scores and also the background image to improve visibility.
+* 8-5-19 LL should increase the firing rate by having 3 different rates, normal (2 shots), medium (4 shots) and fast (6 shots)
+
+* 8-5-19 MC should create a boss stage after every 3 waves to provide a new challenge
+
+* 8-5-19 MC should create environmental obstacles to increase the challenge for the players
+
+* 8-5-19 MC should create different levels so there are more stage options
+
+* 8-5-19 MC should create a menu so that there is a proper user interface to set up and proper GUI for the user to interact
